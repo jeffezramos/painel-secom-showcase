@@ -13,7 +13,7 @@
 
 <br/>
 
-> **🌐 [ACESSAR SHOWCASE AO VIVO (GitHub Pages)](https://jeffezramos.github.io/painel-secom-showcase/)** &nbsp;|&nbsp; **🧭 [Coordenadas Técnicas de API (`COORDENADAS_MANUS.md`)](./COORDENADAS_MANUS.md)**
+> **🌐 [ACESSAR SHOWCASE AO VIVO (GitHub Pages)](https://jeffezramos.github.io/painel-secom-showcase/)**
 
 </div>
 
@@ -152,7 +152,7 @@ flowchart TD
 
 ## 🔒 Privacidade, LGPD & Proteção de Dados
 
-- **Separação de Repositórios:** Este repositório público hospeda exclusivamente a **vitrine estática compilada (`docs/`)**, as capturas sanitizadas e as coordenadas públicas de demonstração (`COORDENADAS_MANUS.md`). O código-fonte completo da aplicação, regras de servidor (`worker.ts`, `server.ts`), variáveis de ambiente e segredos de API permanecem isolados em repositório privado.
+- **Separação de Repositórios:** Este repositório público hospeda exclusivamente a **vitrine estática compilada (`docs/`)**, e as capturas sanitizadas de demonstração. O código-fonte completo da aplicação, regras de servidor (`worker.ts`, `server.ts`), variáveis de ambiente e segredos de API permanecem isolados em repositório privado.
 - **Zero Dados Inventados:** Em estrita observância aos princípios da Administração Pública e à Lei nº 14.133/2021, nenhuma tela exibe métricas, CNPJs, preços ou notas fiscais simuladas.
 - **Conformidade & Segurança:** Controle de acesso autenticado com suporte a **2FA TOTP (RFC 6238)**, bloqueio preventivo contra força bruta e alinhamento estrutural à **LGPD (Lei nº 13.709/2018)** e normas **ISO/IEC 27001 / 27002**.
 
