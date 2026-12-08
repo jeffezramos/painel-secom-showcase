@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🔎 Painel de Compras - SECOM (`v0.1.243`)
+# 🔎 Painel de Compras - SECOM (`v0.1.244`)
 ### **Portal Unificado Somente Consulta a Dados Públicos • Versão Enxuta para Microsoft 365**
 **Idealização, Arquitetura e Desenvolvimento:** Jefferson da Silva Ramos *(Iniciativa Técnica Independente — Sem Vínculo Oficial com o INI/Fiocruz)*
 
-[![Versão v0.1.243](https://img.shields.io/badge/Vers%C3%A3o-v0.1.243_Somente_Consulta-005B36?style=for-the-badge)](#-galeria-interativa-do-sistema-telas-reais-ao-vivo)
+[![Versão v0.1.244](https://img.shields.io/badge/Vers%C3%A3o-v0.1.244_Somente_Consulta-005B36?style=for-the-badge)](#-galeria-interativa-do-sistema-telas-reais-ao-vivo)
 [![Showcase Aberto Sem Login](https://img.shields.io/badge/GitHub_Pages-Acesso_P%C3%BAblico_Sem_Login-0F766E?style=for-the-badge)](https://jeffezramos.github.io/painel-secom-showcase/)
 [![SisComINI Completo](https://img.shields.io/badge/Projeto_Integrado-Ver_SisComINI_Completo-065F46?style=for-the-badge)](https://github.com/jeffezramos/SisComINI-Showcase)
 [![Microsoft 365](https://img.shields.io/badge/Microsoft_365-SharePoint_%7C_Teams_%7C_Windows_11-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](#-estratégia-em-degraus-por-que-somente-consulta-no-microsoft-365)
@@ -59,30 +59,39 @@ O **Painel de Compras - SECOM** é o *"filho pequeno"* enxuto e somente-leitura 
 A arquitetura desta vitrine pública foi auditada em código-fonte e no bundle final compilado (`dist/assets/*.js`) e validada por suíte automatizada Playwright:
 
 - **Zero Dados do SGINI & Zero Tokens no Cliente:** URLs internas e tokens SGINI jamais existem no frontend compilado; rotas `/api/sgini/*`, badges `sginiRef`, selos `DEM SGINI` e exportações SGINI CSV são bloqueados automaticamente na vitrine pública (`isPublicShowcaseMode()`).
-- **Zero Dados Pessoais Sensíveis (LGPD — Lei nº 13.709/2018):** Nenhum CPF, senha, e-mail privado, sessão `/api/auth/session` ou lista de servidores `/api/auth/users` é trafegado ou exibido nas GitHub Pages.
+- **Zero Dados Pessoais Sensíveis (LGPD — Lei nº 13.709/2018):** Nenhum CPF, senha, e-mail privado, sessão `/api/auth/session` ou lista de servidores `/api/auth/users` é trafegado ou exibido nas GitHub Pages — a própria tela visual inicial substitui formulários de CPF/senha por **"Iniciar Painel"**.
 - **Isolamento Estrito do Banco Privado (D1):** Chamadas a `/api/pesquisa-preco/reports`, `/api/habilitacao/reports`, `/api/etp/reports` e `/api/auth/audit-logs`, bem como arquivos PDF internos (`pdfs/`), são bloqueados por código no build público.
 - **Zero Dados Inventados ("Regra de Ouro"):** Nenhuma tabela, ata, CNPJ ou preço é simulado ou fabricado em código; quando uma API governamental oscila, o sistema exibe honestamente a falha de origem.
 - **Transparência Matemática Auditável (`?`):** Toda métrica estatística (Média, Mediana, Menor Preço, CV%, Proximidade `% CATMAT`) acompanha explicação normativa e fórmula exata ao alcance de um clique.
 
 ---
 
-## 🎬 Demonstração Contínua em Tempo Real (`v0.1.243`)
+## 🎬 Demonstração Contínua em Tempo Real (`v0.1.244`)
 
 <div align="center">
-  <img src="./docs/screenshots/painel_secom_showcase_demo.gif" alt="Demonstração animada do Painel de Compras - SECOM v0.1.243 operando sem login com zero SGINI no Microsoft 365" width="960" />
+  <img src="./docs/screenshots/painel_secom_showcase_demo.gif" alt="Demonstração animada do Painel de Compras - SECOM v0.1.244 operando com tela inicial pública Iniciar Painel e zero SGINI no Microsoft 365" width="960" />
   <br/>
-  <sub><i>Fluxo real verificado em v0.1.243: Início SharePoint + Windows 11 (Zero SGINI / Comparar com SisComINI) → Modo Teams & Ranking Real UASG 254492 → Pesquisa de Preços CATMAT 269941 (Somente Consulta) → Histórico de 5 Anos & CV% → Fornecedores RFB/SICAF (CREMER) → Pregões UASG 254492 (223 registros) → Notas Fiscais CGU → Espelho NF-e & Proximidade % CATMAT → Listas e Documentos M365 → Apoio Consultivo Dr. Licitino.</i></sub>
+  <sub><i>Fluxo real verificado em v0.1.244: Tela Inicial Pública ("Iniciar Painel", zero campos de CPF/senha) → Início SharePoint + Windows 11 (Zero SGINI / Comparar com SisComINI) → Modo Teams & Ranking Real UASG 254492 → Pesquisa de Preços CATMAT 269941 (Somente Consulta) → Histórico de 5 Anos & CV% → Fornecedores RFB/SICAF (CREMER) → Pregões UASG 254492 (223 registros) → Notas Fiscais CGU → Espelho NF-e & Proximidade % CATMAT → Listas e Documentos M365 → Apoio Consultivo Dr. Licitino.</i></sub>
 </div>
 
 ---
 
-## 🖼️ Galeria Interativa do Sistema (Telas Reais `v0.1.243`)
+## 🖼️ Galeria Interativa do Sistema (`v0.1.244`)
 
-### 1. Início — SharePoint Online & Windows 11 (`Somente Dados Públicos • Sem SGINI`)
-Tela inicial com aviso explícito de vitrine aberta sem login, **selo `Somente Dados Públicos • Sem SGINI`**, link direto **`Comparar com SisComINI ↗`** e contadores reais ao vivo das bases abertas (**`223 Pregões • 1.024 Atas SRP • 231 DFDs`**).
+### 0. Tela Inicial da Vitrine Pública — `"Iniciar Painel"` (`Sem Login • Zero SGINI • Zero PII`)
+Portal visual de boas-vindas preservando a estética institucional verde-esmeralda, substituindo integralmente os formulários de CPF, senha e cadastro pelo botão **`Iniciar Painel`** e atalho cruzado para o **`SisComINI Completo`**.
 
 <div align="center">
-  <img src="./docs/screenshots/01_inicio_sharepoint_windows11.png" alt="Início do Painel de Compras - SECOM v0.1.243 no SharePoint Online e Windows 11 sem SGINI" width="920" />
+  <img src="./docs/screenshots/00_tela_inicial_vitrine.png" alt="Tela inicial pública da vitrine Painel de Compras - SECOM v0.1.244 com botão Iniciar Painel" width="920" />
+</div>
+
+---
+
+### 1. Início — SharePoint Online & Windows 11 (`Somente Dados Públicos • Sem SGINI`)
+Tela inicial pós-abertura com aviso explícito de vitrine aberta sem login, **selo `Somente Dados Públicos • Sem SGINI`**, link direto **`Comparar com SisComINI ↗`** e contadores reais ao vivo das bases abertas (**`223 Pregões • 1.024 Atas SRP • 231 DFDs`**).
+
+<div align="center">
+  <img src="./docs/screenshots/01_inicio_sharepoint_windows11.png" alt="Início do Painel de Compras - SECOM v0.1.244 no SharePoint Online e Windows 11 sem SGINI" width="920" />
 </div>
 
 ---
@@ -158,8 +167,8 @@ Referências conceituais para integração em **SharePoint Online** / **Microsof
 
 ```mermaid
 flowchart TD
-    M365["Microsoft 365 (SharePoint Online / Teams / Windows 11)"] --> SPA["Painel de Compras - SECOM v0.1.243<br/>(isConsultationOnly + isPublicShowcaseMode)"]
-    SPA <-->|"Alternar para Sistema Completo"| SIS["Vitrine SisComINI v0.1.239<br/>(github.io/SisComINI-Showcase)"]
+    M365["Microsoft 365 (SharePoint Online / Teams / Windows 11)"] --> SPA["Painel de Compras - SECOM v0.1.244<br/>(isConsultationOnly + isPublicShowcaseMode)"]
+    SPA <-->|"Alternar para Sistema Completo"| SIS["Vitrine SisComINI v0.1.240<br/>(github.io/SisComINI-Showcase)"]
     SPA -->|"HTTPS Read-Only (/api/* Públicos)"| GW["Gateway Edge Stateless (Cloudflare Workers)"]
     GW -->|"Catálogo & Proximidade %"| CNBS["CNBS / SERPRO Oficial"]
     GW -->|"Preços 5 Anos & SICAF"| COMP["Compras.gov.br Dados Abertos"]
