@@ -46,7 +46,7 @@ Adotar as ferramentas **Microsoft** já licenciadas e homologadas no setor públ
 <div align="center">
   <img src="./docs/screenshots/painel_secom_showcase_demo.gif" alt="Demonstração animada do Painel de Compras - SECOM integrado ao ambiente Microsoft 365" width="960" />
   <br/>
-  <sub><i>Navegação real capturada em v0.1.239: Login Seguro → Dashboard Teams → SharePoint & Demandas SECOM → Pesquisa de Preços / Peneira IN 65/2021 → SICAF & Sanções → Pregões UASG 254492 → Notas Fiscais CGU + % Proximidade CATMAT → Dr. Licitino.</i></sub>
+  <sub><i>Navegação real capturada em v0.1.240: Estação Windows 11: Login Seguro → Microsoft Teams → SharePoint Online Login Seguro → Dashboard Teams Sidebar Clean → SharePoint & Demandas SECOM → Pesquisa de Preços / Peneira IN 65/2021 → SICAF & Sanções → Pregões UASG 254492 → Notas Fiscais CGU + % Proximidade CATMAT → Dr. Licitino.</i></sub>
 </div>
 
 ---
