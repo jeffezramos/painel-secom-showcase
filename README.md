@@ -7,25 +7,26 @@
 
 ---
 
-## 🌐 Acesso ao Showcase Interativo
+## 🌐 Links Principais
 
-👉 **[Abrir Painel de Compras - SECOM (GitHub Pages)](https://jeffezramos.github.io/painel-secom-showcase/)**
+- **Showcase Ao Vivo (GitHub Pages):** https://jeffezramos.github.io/painel-secom-showcase/
+- **Coordenadas Técnicas de Integração (para Manus / Preview Externo):** [`COORDENADAS_MANUS.md`](./COORDENADAS_MANUS.md)
+- **Gateway Público em Produção (Cloudflare Worker):** `https://siscomini.jeffezramos.workers.dev/api/health`
 
 ---
 
 ## 🧩 O que este Showcase demonstra (Arquitetura & Integração)
 
-Este repositório público hospeda exclusivamente a **camada de apresentação estática (frontend)** do **Painel de Compras - SECOM** em formato de **Showcase**, mantendo o código-fonte do motor backend, regras de autenticação D1 e segredos institucionais protegidos em repositório privado.
+Este repositório público hospeda exclusivamente a **camada de apresentação estática (frontend)** em `docs/` e a documentação de integração em [`COORDENADAS_MANUS.md`](./COORDENADAS_MANUS.md), mantendo o código-fonte do motor backend, regras de autenticação D1 e segredos institucionais protegidos em repositório privado.
 
 1. **Simulação Visual do Ambiente Microsoft 365 (Teams / SharePoint)**:
    - A barra superior (`M365 Showcase`) permite alternar entre os modos **Teams** e **SharePoint**, demonstrando visualmente como a aplicação operará embarcada no ecossistema Microsoft 365 da Fiocruz/INI após a migração institucional.
 2. **Integração Ao Vivo com Fontes Públicas Oficiais (Zero Dados Fictícios)**:
-   - Mesmo hospedado no GitHub Pages, o frontend realiza ponte segura em tempo real com a API de borda (`Cloudflare Worker`), consumindo exclusivamente dados concretos e auditáveis de:
+   - Toda consulta é feita em tempo real via gateway `https://siscomini.jeffezramos.workers.dev` diretamente em:
      - **CNBS & Compras.gov.br** (CATMAT, CATSER, características PDM, Pesquisa de Preços IN 65/2021 e Preços Homologados);
      - **PNCP** (Pregões Eletrônicos, Atas de Registro de Preços, Itens e DFDs/PCA da UASG `254492`);
      - **SICAF / Receita Federal & CGU** (Consulta cadastral de fornecedores, certidões e sanções CEIS/CNEP/CEPIM);
      - **Portal da Transparência — NF-e (CGU)** com cálculo automático de **proximidade semântica (`%`) entre item faturado e CATMAT oficial do CNBS**.
-   - **Controle de Acesso e 2FA**: O acesso aos módulos operacionais permanece protegido por autenticação real em duas etapas (TOTP RFC 6238) e conformidade com LGPD/ISO 27001.
 
 ---
 
