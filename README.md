@@ -13,7 +13,7 @@
 <br/>
 
 > **🌐 [ACESSAR PAINEL AO VIVO (SEM LOGIN • SOMENTE DADOS PÚBLICOS)](https://jeffezramos.github.io/painel-secom-showcase/)**  
-> **🏛️ [VISITAR A VITRINE DO PROJETO-MÃE COMPLETO (`SisComINI`)](https://jeffezramos.github.io/SisComINI-Showcase/) • [Repositório SisComINI-Showcase](https://github.com/jeffezramos/SisComINI-Showcase)**
+> **🏛️ [VISITAR A VITRINE DO PROJETO-MÃE COMPLETO (`SisComINI`)](https://jeffezramos.github.io/SisComINI-Showcase/)** • **👤 [VOLTAR AO PORTFÓLIO @JEFFEZRAMOS](https://github.com/jeffezramos/jeffezramos)**
 
 </div>
 
@@ -168,7 +168,7 @@ Referências conceituais para integração em **SharePoint Online** / **Microsof
 ```mermaid
 flowchart TD
     M365["Microsoft 365 (SharePoint Online / Teams / Windows 11)"] --> SPA["Painel de Compras - SECOM v0.1.248<br/>(isConsultationOnly + isPublicShowcaseMode)"]
-    SPA <-->|"Alternar para Sistema Completo"| SIS["Vitrine SisComINI v0.1.240<br/>(github.io/SisComINI-Showcase)"]
+    SPA <-->|"Alternar para Sistema Completo"| SIS["Vitrine SisComINI v0.1.261<br/>(github.io/SisComINI-Showcase)"]
     SPA -->|"HTTPS Read-Only (/api/* Públicos)"| GW["Gateway Edge Stateless (Cloudflare Workers)"]
     GW -->|"Catálogo & Proximidade %"| CNBS["CNBS / SERPRO Oficial"]
     GW -->|"Preços 5 Anos & SICAF"| COMP["Compras.gov.br Dados Abertos"]
@@ -184,3 +184,7 @@ flowchart TD
 Idealizado, projetado e desenvolvido por **Jefferson da Silva Ramos** *(iniciativa pessoal independente voltada à melhoria contínua de rotinas administrativas em compras públicas)*.
 
 *Copyright © 2026 Jefferson da Silva Ramos. Todos os direitos reservados. Propriedade intelectual protegida nos termos da Lei nº 9.609/1998 e Lei nº 9.610/1998.*
+
+<div align="center">
+  <sub><b>Painel de Compras - SECOM</b> • Idealizado e desenvolvido por <a href="https://github.com/jeffezramos"><b>Jefferson da Silva Ramos</b></a> • <a href="https://github.com/jeffezramos/jeffezramos">Voltar ao Portfólio</a></sub>
+</div>
