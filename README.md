@@ -6,7 +6,7 @@
 
 [![Versão v0.1.248](https://img.shields.io/badge/Vers%C3%A3o-v0.1.248_Somente_Consulta-005B36?style=for-the-badge)](#-galeria-interativa-do-sistema-telas-reais-ao-vivo)
 [![Showcase Aberto Sem Login](https://img.shields.io/badge/GitHub_Pages-Acesso_P%C3%BAblico_Sem_Login-0F766E?style=for-the-badge)](https://jeffezramos.github.io/painel-secom-showcase/)
-[![SisComINI Completo](https://img.shields.io/badge/Projeto_Integrado-Ver_SisComINI_Completo-065F46?style=for-the-badge)](https://github.com/jeffezramos/SisComINI-Showcase)
+[![Projeto Anterior Completo](https://img.shields.io/badge/Projeto_Integrado-Ver_Projeto_Anterior_Completo-065F46?style=for-the-badge)](https://github.com/jeffezramos/SisComINI-Showcase)
 [![Microsoft 365](https://img.shields.io/badge/Microsoft_365-SharePoint_%7C_Teams_%7C_Windows_11-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](#-estratégia-em-degraus-por-que-somente-consulta-no-microsoft-365)
 [![Zero SGINI Zero PII](https://img.shields.io/badge/Dados_P%C3%BAblicos-Zero_SGINI_%7C_Zero_PII-1E293B?style=for-the-badge)](#-seguran%C3%A7a-transpar%C3%AAncia-p%C3%BAblica-e-conformidade-lgpd)
 
@@ -79,7 +79,7 @@ A arquitetura desta vitrine pública foi auditada em código-fonte e no bundle f
 ## 🖼️ Galeria Interativa do Sistema (`v0.1.248`)
 
 ### 0. Tela Inicial da Vitrine Pública — `"Iniciar Painel"` (`Sem Login • Zero SGINI • Zero PII`)
-Portal visual de boas-vindas preservando a estética institucional verde-esmeralda, substituindo integralmente os formulários de CPF, senha e cadastro pelo botão **`Iniciar Painel`** e atalho cruzado para o **`SisComINI Completo`**.
+Portal visual de boas-vindas preservando a estética institucional verde-esmeralda, substituindo integralmente os formulários de CPF, senha e cadastro pelo botão **`Iniciar Painel`** e atalho cruzado para o **`Projeto Anterior Completo`**.
 
 <div align="center">
   <img src="./docs/screenshots/00_tela_inicial_vitrine.png" alt="Tela inicial pública da vitrine Painel de Compras - SECOM v0.1.248 com botão Iniciar Painel" width="920" />
